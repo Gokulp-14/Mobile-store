@@ -40,6 +40,13 @@ footer a:hover {
   font-weight: 700;
 }
 
+
+#menu {
+  visibility: visible; 
+  flex-grow: 0;  
+  
+  
+}
 .banner {
   background-color: #2f46c8;
   color: #ffffff;
